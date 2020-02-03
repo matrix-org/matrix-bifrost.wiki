@@ -5,7 +5,7 @@
 
 ## XMPP -> Matrix
 
-* Direct chats: `#USERNAME_DOMAIN@matrix.org`
+* Direct chats: `USERNAME_DOMAIN@matrix.org`
   - (old syntax `USERNAME_DOMAIN@bridge.xmpp.matrix.org`)
 * Public chats: `#ALIAS#DOMAIN@matrix.org`
   - (old syntax `#ALIAS#DOMAIN@bridge.xmpp.matrix.org`)
