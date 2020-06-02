@@ -3,7 +3,7 @@ matrix.org hosts a public instance of Bifröst for XMPP bridging. You can join a
 ## Matrix -> XMPP
 
 * Private chats: `@_xmpp_USER=40DOMAIN:matrix.org`
-* MUCs: `#_xmpp_MUCDOMAIN_MUCNAME:matrix.org`
+* MUCs: `#xmpp_MUCNAME_MUCDOMAIN:matrix.org`
 
 ## XMPP -> Matrix
 
