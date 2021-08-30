@@ -10,6 +10,9 @@ matrix.org hosts a public instance of Bifröst for XMPP bridging. You can join a
 * Direct chats: `USERNAME_DOMAIN@matrix.org`
 * Public chats: `#ALIAS#DOMAIN@matrix.org`
 
+Important:
+As XMPP User you can only join rooms which adress or alias-adress is lower case.
+
 ### Old syntax
 
 The previous instance hosted by matrix.org, which died in April 2019, had a different syntax for XMPP -> Matrix addresses. They are here for historical reference only.
