@@ -19,3 +19,7 @@ The previous instance hosted by matrix.org, which died in April 2019, had a diff
 
 * Direct chats: `USERNAME_DOMAIN@bridge.xmpp.matrix.org`
 * Public chats: `#ALIAS#DOMAIN@bridge.xmpp.matrix.org`
+
+## Other instances
+
+* [aria-net.org bifrost and other bridges page](https://aria-net.org/SitePages/Portal/Bridges.aspx)
