@@ -11,7 +11,7 @@ matrix.org hosts a public instance of Bifröst for XMPP bridging. You can join a
 * Public chats: `#ALIAS#DOMAIN@matrix.org`
 
 Important:
-As XMPP User you can only join rooms which adress or local-alias-adress is lower case.
+As XMPP User you can only join rooms which address or local-alias-address is lower case.
 
 ### Old syntax
 
