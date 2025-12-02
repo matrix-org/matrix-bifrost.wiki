@@ -22,4 +22,4 @@ The previous instance hosted by matrix.org, which died in April 2019, had a diff
 
 ## Other instances
 
-* [aria-net.org bifrost and other bridges page](https://aria-net.org/SitePages/Portal/Bridges.aspx)
+* [aria-net.org bifrost and other bridges page](https://archon.im/arianet/matrix-homeserver/services/)
